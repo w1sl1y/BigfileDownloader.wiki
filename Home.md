@@ -1,4 +1,8 @@
 # 示例：
+
+
+
+
 `DownloadManager.getInstance()`
                 `.setTempFilePath(Environment.getExternalStorageDirectory() + "/temp_download")`
                 `.download(url, path, new ICallback() {`
